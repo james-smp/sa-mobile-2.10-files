@@ -4513,8 +4513,8 @@
     {
       "name": "fonts.zip",
       "url": "https://github.com/james-smp/sa-mobile-2.10-files/releases/download/data-v1/fonts.zip",
-      "size": 5023616,
-      "sha256": "9666f8d9b5deb5f325f8424496efc3b1c163294f3cf1dcb25180ed30ea3a401e",
+      "size": 6107221,
+      "sha256": "673bfa80e7f070edee52324aa525ec1c2eb418f799866a078febc53077cdfb05",
       "files": [
         {
           "path": "fonts/arial.ttf",
@@ -4640,6 +4640,48 @@
           "path": "fonts/wingdings3.ttf",
           "size": 35328,
           "sha256": "ac9ee085920a3d8b076d5e0c61dc9df42c4bac28d1fc968344f9ceddb3972f69",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/arial_bold.ttf",
+          "size": 352224,
+          "sha256": "df70597f0bdf49da3af270138f8a34396e4f5618c671a1db3480e626f38aaece",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/gtaweap3.ttf",
+          "size": 104004,
+          "sha256": "b7d7a38d4f6b729e961984eaec1248c5bdcf925d3d869a7e944e246e777a5271",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/palatino_linotype.ttf",
+          "size": 489884,
+          "sha256": "80d79cb49ca8562bb8cd230b0787177434fa2840cff732c7f047453081afa730",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/quartz_ms.ttf",
+          "size": 51032,
+          "sha256": "6ac1992993774705ff4983bd306c8d5f9ca3168ad997226abdfb07c3e23de6ea",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/segoe_print.ttf",
+          "size": 172448,
+          "sha256": "4061e7eb9833327b08b56aa354455a4f5263e0e2ebd57ea1c9071a96d90fad35",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/segoe_script.ttf",
+          "size": 620204,
+          "sha256": "8f6328619340426b2c985f6fd305bb64d164b20b20a5b493a21533761bd5d631",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/wingding.ttf",
+          "size": 82180,
+          "sha256": "9bcd6064e3b52fa30a347edd6e82506e2ec8b1602930b423c629a82c10468a5b",
           "gpu": "all"
         }
       ]
