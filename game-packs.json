@@ -4509,6 +4509,140 @@
           "gpu": "all"
         }
       ]
+    },
+    {
+      "name": "fonts.zip",
+      "url": "https://github.com/james-smp/sa-mobile-2.10-files/releases/download/data-v1/fonts.zip",
+      "size": 5023616,
+      "sha256": "9666f8d9b5deb5f325f8424496efc3b1c163294f3cf1dcb25180ed30ea3a401e",
+      "files": [
+        {
+          "path": "fonts/arial.ttf",
+          "size": 1045720,
+          "sha256": "b3658eadae55e682b5f69eb64c439c1ecc8f196c0bb8d4756d145d13bc86476a",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/calibri.ttf",
+          "size": 1650632,
+          "sha256": "57e93ff143572bcc092c1f56202d43ddc07bb119aa104c6d7af163470fb551f6",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/comicsansms.ttf",
+          "size": 272612,
+          "sha256": "fc7fbc3fb456a363f1f719b0ec62ae093c78124bb6da046006ae7e217a6b8575",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/consolas.ttf",
+          "size": 453088,
+          "sha256": "cf00b507b3286870cc5064ebd0633c303f70b491a4af25eec2d32df413db0179",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/constantia.ttf",
+          "size": 448376,
+          "sha256": "495577bf8ef74deab6ecc2e7acf63cd966184148f9bc2044a1068cd58501577e",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/corbel.ttf",
+          "size": 277168,
+          "sha256": "a183b77b655df66793639af7874828fb50f748dc4af57ae40f758156f7f34634",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/couriernew.ttf",
+          "size": 817164,
+          "sha256": "e4a66a0259718d0c8f4b6e14319b4803ced45afbddf3abba8b8c3e2006856206",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/georgia.ttf",
+          "size": 219712,
+          "sha256": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/impact.ttf",
+          "size": 206784,
+          "sha256": "d8bbdb72e3f930157824b2e59677d3a912d4512c14a948e6656a2e3fb0c935ad",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/lucidaconsole.ttf",
+          "size": 111108,
+          "sha256": "2ca2cfde263fa420e8d39420f075ee9ac80bc0794272c53ac4571a88f8a075a6",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/marlett.ttf",
+          "size": 27724,
+          "sha256": "b7397adf2dcc24ca790348a3c26deb2122b45e5728fd25fc588de4cf5a75b469",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/palatinolinotype.ttf",
+          "size": 472284,
+          "sha256": "e47d594e2e2bc31b28f87b6f66483d32f925843ceb002f919c7a403aca48813d",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/symbol.ttf",
+          "size": 69036,
+          "sha256": "bbf1192965e5266fbf23370416337d2861fc1e8bd349def93f2994ba67382fc3",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/tahoma.ttf",
+          "size": 919260,
+          "sha256": "9af03d4ad44a3b413d92f7de48b94aa7cc8a1471a75d498406eae837f62ee1d1",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/timesnewroman.ttf",
+          "size": 1190736,
+          "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/trebuchetms.ttf",
+          "size": 254396,
+          "sha256": "fe3e8bdd64c1c9f3b9cf5189d06510c80d72cec28e03d04bffc560f77eec58d1",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/verdana.ttf",
+          "size": 243304,
+          "sha256": "6a8481fe107ee547893c018b13dba291c2020bec3de5da6525d9ac09f6bc2105",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/webdings.ttf",
+          "size": 120560,
+          "sha256": "67461fabd8329d0d8ad62689cac642b34fac81c754ff9077ad211160ec62282d",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/wingdings.ttf",
+          "size": 82180,
+          "sha256": "9bcd6064e3b52fa30a347edd6e82506e2ec8b1602930b423c629a82c10468a5b",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/wingdings2.ttf",
+          "size": 65788,
+          "sha256": "fa671b6fddedd57f158ab90b6aa6a7c33db6f41ab620db72b7ad1e57c38bda5f",
+          "gpu": "all"
+        },
+        {
+          "path": "fonts/wingdings3.ttf",
+          "size": 35328,
+          "sha256": "ac9ee085920a3d8b076d5e0c61dc9df42c4bac28d1fc968344f9ceddb3972f69",
+          "gpu": "all"
+        }
+      ]
     }
   ]
 }
